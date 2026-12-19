@@ -135,7 +135,7 @@ Once the image files are committed, embed them here with relative Markdown paths
 ![TCP file transfer completed successfully](screenshots/tcp-file-transfer.png)
 
 ### TCP domain lookup
-![TCP client and server domain lookup](screenshots/tcp-domain-lookup.png)
+![TCP client and server domain lookup](screenshots/tcp-domain-lookup.jpg)
 
 ### DNS lookup
 ![DNS client and server lookup output](screenshots/dns-lookup.png)
