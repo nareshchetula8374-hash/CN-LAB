@@ -129,13 +129,13 @@ Once the image files are committed, embed them here with relative Markdown paths
 ## Lab execution screenshots
 
 ### UDP messaging
-![UDP client and server messaging](screenshots/udp-messaging.webp)
+![UDP client and server messaging](screenshots/udp-messaging.png)
 
 ### TCP file transfer
-![TCP file transfer completed successfully](screenshots/tcp-file-transfer.webp)
+![TCP file transfer completed successfully](screenshots/tcp-file-transfer.png)
 
 ### TCP domain lookup
-![TCP client and server domain lookup](screenshots/tcp-domain-lookup.webp)
+![TCP client and server domain lookup](screenshots/tcp-domain-lookup.png)
 
 ### DNS lookup
-![DNS client and server lookup output](screenshots/dns-lookup.webp)
+![DNS client and server lookup output](screenshots/dns-lookup.png)
