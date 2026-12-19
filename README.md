@@ -125,3 +125,17 @@ Once the image files are committed, embed them here with relative Markdown paths
 - Run the server before its client. Otherwise, the client may report that the connection was refused.
 - The DNS examples rely on the computer's configured DNS resolver and an active network connection.
 - These scripts are intended for learning basic socket communication, not production deployment.
+
+## Lab execution screenshots
+
+### UDP messaging
+![UDP client and server messaging](screenshots/udp-messaging.webp)
+
+### TCP file transfer
+![TCP file transfer completed successfully](screenshots/tcp-file-transfer.webp)
+
+### TCP domain lookup
+![TCP client and server domain lookup](screenshots/tcp-domain-lookup.webp)
+
+### DNS lookup
+![DNS client and server lookup output](screenshots/dns-lookup.webp)
